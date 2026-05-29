@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppiumTestApp</string>
+    <string name="form_title">Test Form</string>
+
+    <!-- Login screen -->
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="label_login_title">Appium Test App</string>
+    <string name="label_login_subtitle">Login to continue</string>
+
+    <!-- Form screen -->
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_comments">Additional Comments</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_notification">Notification Preference</string>
+    <string name="label_subscribe">Subscribe to newsletter</string>
+    <string name="btn_select_date">Select Date of Birth</string>
+    <string name="btn_submit">Submit Form</string>
+    <string name="btn_clear">Clear Form</string>
+    <string name="btn_logout">Logout</string>
+    <string name="label_result_title">Submission Result:</string>
+    <string name="form_submitted_prefix">Form submitted!\n\n</string>
+    <string name="label_form_title">Test Form</string>
+    <string name="label_form_subtitle">Fill in the fields below</string>
+
+    <!-- Gender spinner options -->
+    <string-array name="gender_options">
+        <item>Select Gender</item>
+        <item>Male</item>
+        <item>Female</item>
+        <item>Non-binary</item>
+        <item>Prefer not to say</item>
+    </string-array>
+
+    <!-- Notification radio options -->
+    <string name="radio_email_notify">Email</string>
+    <string name="radio_sms_notify">SMS</string>
+    <string name="radio_push_notify">Push Notification</string>
+    <string name="radio_none_notify">None</string>
+
+    <!-- Content descriptions for Appium accessibility locators -->
+    <string name="cd_username">Username field</string>
+    <string name="cd_password">Password field</string>
+    <string name="cd_login_btn">Login button</string>
+    <string name="cd_error_msg">Login error message</string>
+    <string name="cd_full_name">Full name field</string>
+    <string name="cd_email">Email address field</string>
+    <string name="cd_age">Age field</string>
+    <string name="cd_gender_spinner">Gender dropdown</string>
+    <string name="cd_subscribe_checkbox">Subscribe checkbox</string>
+    <string name="cd_radio_email">Email notification radio</string>
+    <string name="cd_radio_sms">SMS notification radio</string>
+    <string name="cd_radio_push">Push notification radio</string>
+    <string name="cd_radio_none">None notification radio</string>
+    <string name="cd_date_btn">Date picker button</string>
+    <string name="cd_selected_date">Selected date display</string>
+    <string name="cd_comments">Comments field</string>
+    <string name="cd_submit_btn">Submit button</string>
+    <string name="cd_clear_btn">Clear form button</string>
+    <string name="cd_logout_btn">Logout button</string>
+    <string name="cd_result_text">Form result text</string>
+</resources>

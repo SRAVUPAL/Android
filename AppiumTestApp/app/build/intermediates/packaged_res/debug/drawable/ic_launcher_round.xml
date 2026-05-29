@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Circular blue background -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0"/>
+    <!-- "AT" letters in white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,70 L35,35 L42,35 L57,70 L50,70 L46.5,60 L30.5,60 L27,70 Z M33,54 L44,54 L38.5,40 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,35 L90,35 L90,41 L78,41 L78,70 L72,70 L72,41 L60,41 Z"/>
+</vector>
